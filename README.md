@@ -5,7 +5,7 @@ I'm a third-year Computer Science student at Dalhousie University, based in Nova
 ## What I'm working on
 - **Wave simulation**: a 2D wave simulation written in python, being rendered with pygame
 - **Rubik's Cube Solver**: a 3x3 solver written in C, with the cube rendered in OpenGL
-- **Learning IoT**: Designing schematics for future micro controller projects
+- **Learning IoT**: Designing schematics for future micro controller projects. Hosting an IoT dashboard on a raspberry pi to track all these mini projects.
     1. Room monitor: Temperature, humidity, light, screen
     2. RFID Access control: RFID Cloning and security
     3. Motorcycle Lean angle: GPS and IMU that logs routes, speed and lean angle in curves
